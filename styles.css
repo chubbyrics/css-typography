@@ -1,0 +1,42 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #000000; /* Keeps the background dark like your example */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.portrait-wrapper {
+    width: 100%;
+    height: 100vh;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+p {
+    margin: 0;
+    /* Using a heavy font makes the person more visible */
+    font-family: 'Impact', 'Arial Black', sans-serif; 
+    font-size: 10px; 
+    line-height: 8px; /* Tight line height is key for the "solid" look */
+    text-align: justify;
+    word-break: break-all;
+    
+    /* Replace 'portrait.jpg' with your actual image file name */
+    background: url('picture.png') no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+    
+    /* This clips the image to the text only */
+    -webkit-background-clip: text;
+    background-clip: text;
+    
+    /* Makes the text itself invisible so the image shows through */
+    color: transparent;
+    
+    /* Optional: adds a slight "glow" to the text for more detail */
+    filter: brightness(1.2) contrast(1.1);
+}
